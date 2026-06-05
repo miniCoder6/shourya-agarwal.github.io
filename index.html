@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shourya Agarwal | Portfolio</title>
+    <meta name="description" content="Portfolio of Shourya Agarwal, Systems & Software Developer">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;600&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Matrix Background -->
+    <canvas id="matrix-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+
+    <nav id="navbar">
+        <div class="nav-content">
+            <div class="logo">&lt;SA /&gt;</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#skills">Skills</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section">
+            <div class="hero-content reveal">
+                <div class="terminal-window glass">
+                    <div class="terminal-header">
+                        <span class="btn-red"></span>
+                        <span class="btn-yellow"></span>
+                        <span class="btn-green"></span>
+                        <span class="terminal-title">shourya@system: ~</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p class="prompt"><span class="user">shourya@system</span>:<span class="dir">~</span>$ whoami</p>
+                        <h1 class="name glow-text">Shourya Agarwal</h1>
+                        <p class="prompt"><span class="user">shourya@system</span>:<span class="dir">~</span>$ cat intro.txt</p>
+                        <h2 class="title"><span class="typed-text"></span></h2>
+                        <p class="bio">> A passionate student and developer constantly learning about systems programming, concurrency, and building optimized backends.</p>
+                        
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn btn-primary cyber-btn">ls -l ./projects</a>
+                        </div>
+                        
+                        <div class="social-links mt-4">
+                            <a href="https://github.com/miniCoder6" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="mailto:shourya@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Achievements Section -->
+        <section id="about" class="section">
+            <h2 class="section-title reveal glow-text">&gt; EDUCATION</h2>
+            <div class="education-grid">
+                <div class="edu-card glass reveal cyber-card">
+                    <div class="edu-header">
+                        <h3><i class="fas fa-university icon-accent"></i> IIT Guwahati</h3>
+                        <span class="edu-year">2026</span>
+                    </div>
+                    <p class="institute">B.Tech - Mathematics and Computing</p>
+                    <p style="color: var(--text-secondary); margin-top: 10px; font-size: 0.9rem;">Coursework: Data Structures & Algorithms, Operating Systems, Computer Architecture, Discrete Mathematics.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title reveal glow-text">&gt; CORE_PROJECTS</h2>
+            <div class="project-grid">
+                
+                <!-- Project 1 -->
+                <div class="project-card glass reveal cyber-card">
+                    <div class="project-content">
+                        <h3><i class="fas fa-terminal icon-accent"></i> High-Performance Shell Daemon</h3>
+                        <ul class="project-desc-list">
+                            <li>Architected an <strong>event-driven Rust daemon</strong> optimized for ultra-low latency IPC.</li>
+                            <li>Engineered a custom <strong>Write-Ahead Log (WAL)</strong> and <strong>O(k) Radix Tries</strong> to enable sub-millisecond command ingestion.</li>
+                            <li>Integrated <strong>Markov Chains</strong> and <strong>BM25 algorithms</strong> for high-frequency DAG state prediction.</li>
+                            <li>Developed an <strong>AST recursive-descent parser</strong> for custom querying.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Rust</span><span>Unix Sockets</span><span>Radix Tries</span><span>BM25</span>
+                        </div>
+                        <a href="https://github.com/miniCoder6/flux" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass reveal cyber-card">
+                    <div class="project-content">
+                        <h3><i class="fas fa-microchip icon-accent"></i> FuzzySearch & RISC-V SoC</h3>
+                        <ul class="project-desc-list">
+                            <li>Architected a 5-stage pipelined <strong>RV32IMFB RISC-V processor</strong> with dynamic branch prediction.</li>
+                            <li>Engineered a <strong>DMA controller</strong> and <strong>MMIO</strong> for zero-copy memory streaming.</li>
+                            <li>Built computational engines for <strong>AES-128 cryptography</strong>, <strong>LZ77 compression</strong>, and <strong>Bloom filters</strong>.</li>
+                            <li>Developed bare-metal <strong>C firmware</strong> and optimized <strong>Levenshtein DP</strong> from O(N²) to O(N).</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Verilog</span><span>RISC-V</span><span>C Firmware</span><span>Algorithms</span>
+                        </div>
+                        <a href="https://github.com/miniCoder6/RV5" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass reveal cyber-card">
+                    <div class="project-content">
+                        <h3><i class="fas fa-brain icon-accent"></i> AI Dungeon Master</h3>
+                        <ul class="project-desc-list">
+                            <li>Engineered an <strong>LLM RPG framework</strong> via LangChain (LCEL), Groq Llama 3.1, and Streamlit.</li>
+                            <li>Architected a <strong>ChromaDB</strong> persistent memory layer using Hugging Face embeddings and state-compression algorithms.</li>
+                            <li>Developed <strong>NER pipelines</strong> to dynamically route NPC state into Vector DBs.</li>
+                            <li>Designed robust <strong>context assembly algorithms</strong> optimizing the LLM context window.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Python</span><span>Llama 3.1</span><span>LangChain</span><span>ChromaDB</span>
+                        </div>
+                        <a href="https://github.com/miniCoder6/dungeon-master-bot" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass reveal cyber-card">
+                    <div class="project-content">
+                        <h3><i class="fas fa-network-wired icon-accent"></i> ThreadSafeQueueLib</h3>
+                        <ul class="project-desc-list">
+                            <li>Engineered a scalable <strong>C++ concurrency library</strong> featuring wait-free SPSC and lock-free MPSC/MPMC queues.</li>
+                            <li>Implemented <strong>atomic memory ordering</strong> and <strong>cache-line alignment</strong> to strictly eliminate false sharing and maximize throughput.</li>
+                            <li>Built a multi-threaded benchmarking framework to evaluate queue throughput, latency, and contention.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>C++17</span><span>Atomics</span><span>Lock-Free</span>
+                        </div>
+                        <a href="https://github.com/miniCoder6/ThreadSafeQueueLib" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card glass reveal cyber-card">
+                    <div class="project-content">
+                        <h3><i class="fas fa-route icon-accent"></i> Corporate Routing Engine</h3>
+                        <ul class="project-desc-list">
+                            <li>Developed a high-performance routing backend in C++ utilizing <strong>Variable Neighborhood Search (VNS)</strong> and <strong>Memetic Algorithms</strong>.</li>
+                            <li>Parallelized workloads using thread pools to rapidly solve complex logistical constraints.</li>
+                            <li>Created a Next.js frontend to visualize optimal routes in real-time.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>C++</span><span>Algorithms</span><span>Next.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card glass reveal cyber-card">
+                    <div class="project-content">
+                        <h3><i class="fas fa-chart-line icon-accent"></i> Ebullient Securities</h3>
+                        <ul class="project-desc-list">
+                            <li>Designed an Algorithmic Trading architecture utilizing Reinforcement Learning.</li>
+                            <li>Modeled the trading environment as a <strong>Markov Decision Process (MDP)</strong>.</li>
+                            <li>Built complex data pipelines for backtesting and evaluating trading strategies.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Python</span><span>Reinforcement Learning</span><span>Quant</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="section">
+            <h2 class="section-title reveal glow-text">&gt; ACHIEVEMENTS</h2>
+            <div class="education-grid">
+                <div class="edu-card glass reveal cyber-card">
+                    <div class="edu-header">
+                        <h3><i class="fas fa-trophy icon-accent"></i> Inter IIT Tech Meet</h3>
+                        <span class="edu-year">4th Position</span>
+                    </div>
+                    <p class="institute">Secured 4th position nationally for the Ebullient Securities Algorithmic Trading project, demonstrating strong quantitative and modeling skills.</p>
+                </div>
+                <div class="edu-card glass reveal cyber-card">
+                    <div class="edu-header">
+                        <h3><i class="fas fa-medal icon-accent"></i> Inter Hostel Kriti</h3>
+                        <span class="edu-year">Gold Medal</span>
+                    </div>
+                    <p class="institute">Awarded the Gold Medal for the Corporate Routing project, outperforming numerous teams in algorithmic optimization and parallel computing.</p>
+                </div>
+                <div class="edu-card glass reveal cyber-card">
+                    <div class="edu-header">
+                        <h3><i class="fas fa-code icon-accent"></i> Competitive Programming</h3>
+                        <span class="edu-year">CodeChef</span>
+                    </div>
+                    <p class="institute">Active participant and strong performer in competitive programming, consistently solving complex data structure and algorithm challenges.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title reveal glow-text">&gt; TECH_STACK</h2>
+            <div class="skills-container glass reveal cyber-card">
+                <div class="skill-category">
+                    <div class="skill-tags">
+                        <span class="cyber-tag">C++ / C</span>
+                        <span class="cyber-tag">Rust</span>
+                        <span class="cyber-tag">Python</span>
+                        <span class="cyber-tag">Verilog</span>
+                        <span class="cyber-tag">JavaScript / React</span>
+                        <span class="cyber-tag">Algorithms & Data Structures</span>
+                        <span class="cyber-tag">System Architecture</span>
+                        <span class="cyber-tag">Multithreading</span>
+                        <span class="cyber-tag">LLMs / LangChain</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shourya Agarwal. SYSTEM_READY.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
